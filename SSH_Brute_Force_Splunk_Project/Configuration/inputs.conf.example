@@ -1,0 +1,4 @@
+[monitor:///var/log/auth.log]
+disabled = 0
+index = ssh_lab
+sourcetype = linux_secure

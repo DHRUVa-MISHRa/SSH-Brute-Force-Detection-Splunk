@@ -1,0 +1,5 @@
+index="ssh_lab" sourcetype="linux_secure" "Failed password"
+| rex "from (?<attacker_ip>[0-9.]+)"
+| rex "Failed password for (invalid user )?(?<target_username>\\S+)"
+| table _time attacker_ip target_username host source
+| sort - _time

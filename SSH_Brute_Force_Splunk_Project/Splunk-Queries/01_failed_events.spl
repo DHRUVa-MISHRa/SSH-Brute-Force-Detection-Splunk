@@ -1,0 +1,3 @@
+index="ssh_lab" sourcetype="linux_secure" "Failed password"
+| table _time host source _raw
+| sort - _time
