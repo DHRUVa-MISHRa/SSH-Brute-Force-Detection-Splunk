@@ -1,0 +1,2 @@
+index="ssh_lab" sourcetype="linux_secure" "Failed password"
+| stats count as Total_Failed_Attempts

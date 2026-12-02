@@ -1,0 +1,4 @@
+index="ssh_lab" sourcetype="linux_secure" "Failed password" earliest=-5m latest=now
+| rex "from (?<attacker_ip>[0-9.]+)"
+| stats count as Failed_Attempts by attacker_ip
+| where Failed_Attempts >= 3
